@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "trustlayer"
+version: 0.1.0
+authors:
+  - family-names: Vakhshouri
+    given-names: Amin
+    affiliation: dataquanta LLC
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "A trust layer for fast pedestal-stability surrogates: calibrated error bars, out-of-distribution alarms and few-shot recalibration"
+  authors:
+    - family-names: Vakhshouri
+      given-names: Amin
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.06597"
+  url: "https://arxiv.org/abs/2611.06597"
