@@ -7,7 +7,7 @@ name = "trustlayer"
 version = "0.1.0"
 description = "Calibrated error bars, out-of-distribution alarms and few-shot recalibration for any surrogate model"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.22"]
 authors = [{ name = "Amin Vakhshouri" }, { name = "dataquanta LLC" }]
 license = { text = "Apache-2.0" }
